@@ -1,7 +1,7 @@
 {
   "name": "Ordini Bar",
   "short_name": "Ordini Bar",
-  "description": "Ordini ai fornitori, catalogo, eventi, personale e rendiconto del bar.",
+  "description": "Ordini, catalogo, controlli HACCP, turni e conti del bar.",
   "lang": "it",
   "start_url": "./",
   "display": "standalone",

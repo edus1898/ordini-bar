@@ -1,4 +1,4 @@
-// Fa funzionare l'app anche senza rete. 7465be1f2d cambia a ogni build.
+// Fa funzionare l'app anche senza rete. ad2d23436b cambia a ogni build.
 const CACHE = 'ordini-bar-__VERSION__';
 const FILES = ['./', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
