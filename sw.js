@@ -1,5 +1,5 @@
-// Fa funzionare l'app anche senza rete. 8f6d76a721 cambia a ogni build.
-const CACHE = 'ordini-bar-8f6d76a721';
+// Fa funzionare l'app anche senza rete. bbd70d1220 cambia a ogni build.
+const CACHE = 'ordini-bar-bbd70d1220';
 const FILES = ['./', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
